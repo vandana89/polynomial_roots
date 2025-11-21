@@ -1,0 +1,29 @@
+{
+  "degree": 3,
+  "coefficients": [
+    "1",
+    "-23",
+    "160",
+    "-336"
+  ],
+  "usedRoots": [
+    {
+      "key": 1,
+      "base": 10,
+      "value": "4",
+      "value_decimal": "4"
+    },
+    {
+      "key": 2,
+      "base": 2,
+      "value": "111",
+      "value_decimal": "7"
+    },
+    {
+      "key": 3,
+      "base": 10,
+      "value": "12",
+      "value_decimal": "12"
+    }
+  ]
+}
